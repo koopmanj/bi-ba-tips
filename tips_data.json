@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "content": "Commit your code frequently with descriptive messages",
+    "category": "git",
+    "tags": ["version-control", "best-practice"],
+    "created_at": "2026-01-17T00:00:00"
+  },
+  {
+    "id": 2,
+    "content": "Use meaningful variable names that describe the data they hold",
+    "category": "programming",
+    "tags": ["code-quality", "readability"],
+    "created_at": "2026-01-17T00:00:00"
+  },
+  {
+    "id": 3,
+    "content": "Take regular breaks every 50 minutes to maintain productivity",
+    "category": "productivity",
+    "tags": ["health", "time-management"],
+    "created_at": "2026-01-17T00:00:00"
+  },
+  {
+    "id": 4,
+    "content": "Write tests before fixing bugs to prevent regressions",
+    "category": "testing",
+    "tags": ["best-practice", "quality-assurance"],
+    "created_at": "2026-01-17T00:00:00"
+  },
+  {
+    "id": 5,
+    "content": "Document your code's 'why', not just the 'what'",
+    "category": "programming",
+    "tags": ["documentation", "best-practice"],
+    "created_at": "2026-01-17T00:00:00"
+  }
+]
